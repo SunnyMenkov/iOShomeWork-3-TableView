@@ -10,7 +10,6 @@
 		11EAAED02F69C0340019F2B2 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11EAAECF2F69C0340019F2B2 /* AppDelegate.swift */; };
 		11EAAED22F69C0340019F2B2 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11EAAED12F69C0340019F2B2 /* SceneDelegate.swift */; };
 		11EAAED42F69C0340019F2B2 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11EAAED32F69C0340019F2B2 /* ViewController.swift */; };
-		11EAAED72F69C0340019F2B2 /* Base in Resources */ = {isa = PBXBuildFile; fileRef = 11EAAED62F69C0340019F2B2 /* Base */; };
 		11EAAED92F69C0360019F2B2 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 11EAAED82F69C0360019F2B2 /* Assets.xcassets */; };
 		11EAAEDC2F69C0360019F2B2 /* Base in Resources */ = {isa = PBXBuildFile; fileRef = 11EAAEDB2F69C0360019F2B2 /* Base */; };
 /* End PBXBuildFile section */
@@ -20,7 +19,6 @@
 		11EAAECF2F69C0340019F2B2 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		11EAAED12F69C0340019F2B2 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 		11EAAED32F69C0340019F2B2 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
-		11EAAED62F69C0340019F2B2 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		11EAAED82F69C0360019F2B2 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		11EAAEDB2F69C0360019F2B2 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		11EAAEDD2F69C0360019F2B2 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
@@ -59,7 +57,6 @@
 				11EAAECF2F69C0340019F2B2 /* AppDelegate.swift */,
 				11EAAED12F69C0340019F2B2 /* SceneDelegate.swift */,
 				11EAAED32F69C0340019F2B2 /* ViewController.swift */,
-				11EAAED52F69C0340019F2B2 /* Main.storyboard */,
 				11EAAED82F69C0360019F2B2 /* Assets.xcassets */,
 				11EAAEDA2F69C0360019F2B2 /* LaunchScreen.storyboard */,
 				11EAAEDD2F69C0360019F2B2 /* Info.plist */,
@@ -127,7 +124,6 @@
 			files = (
 				11EAAED92F69C0360019F2B2 /* Assets.xcassets in Resources */,
 				11EAAEDC2F69C0360019F2B2 /* Base in Resources */,
-				11EAAED72F69C0340019F2B2 /* Base in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -147,14 +143,6 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXVariantGroup section */
-		11EAAED52F69C0340019F2B2 /* Main.storyboard */ = {
-			isa = PBXVariantGroup;
-			children = (
-				11EAAED62F69C0340019F2B2 /* Base */,
-			);
-			name = Main.storyboard;
-			sourceTree = "<group>";
-		};
 		11EAAEDA2F69C0360019F2B2 /* LaunchScreen.storyboard */ = {
 			isa = PBXVariantGroup;
 			children = (
@@ -296,7 +284,7 @@
 				INFOPLIST_FILE = thirdlesson/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UIMainStoryboardFile = "";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -323,7 +311,7 @@
 				INFOPLIST_FILE = thirdlesson/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UIMainStoryboardFile = "";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
